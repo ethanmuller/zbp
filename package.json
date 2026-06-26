@@ -1,0 +1,18 @@
+{
+  "name": "zebra-print-server",
+  "version": "1.0.0",
+  "description": "Drop-in replacement for Zebra Browser Print — local USB print server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "usb": "^2.13.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
